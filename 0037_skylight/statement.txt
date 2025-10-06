@@ -1,0 +1,18 @@
+SKYLIGHT
+
+decorate a football feild with N x M lights
+sells jetpacks for viewers, each has K uses each use burns L thb of fuel
+then the total price is all the lights + the jetpack fuel MUST ALWAYS BE AN INTIGER
+
+task: write a program to alculate the least amount of money that they need to amke to break even
+
+Inputs:
+    1) N and M (width and height of feild)
+    2) L and K (how much it costs per flight and amount of flights 1<=L,K<=100)
+    3) C (Number of visitors 1<=C<=1,000)
+    4) prices of each square N x M;
+
+
+SOLUTION:
+calculate the amount were paying which is all the blocks added up + the jetpack [lights + KxL] 
+and to check the amount needed to bre:qka even is that / C(number of people)
